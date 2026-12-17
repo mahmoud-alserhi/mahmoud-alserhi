@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" role="img" aria-label="GitHub stats">
+  <defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#16b8ec"/><stop offset="1" stop-color="#687dff"/></linearGradient></defs>
+  <rect x="1" y="1" width="478" height="228" rx="18" fill="url(#background)" stroke="#263653"/>
+  
+    <text x="24" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="18" font-weight="700" fill="#edf4ff">GitHub stats</text>
+    <text x="456" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#a6b4c9">since 2021</text><g transform="translate(24 68)"><rect width="208" height="59" rx="11" fill="#121e38"/>
+      <text x="17" y="30" font-family='Segoe UI,Arial,sans-serif' font-size="23" font-weight="800" fill="#edf4ff">64</text>
+      <text x="17" y="49" font-family='Segoe UI,Arial,sans-serif' font-size="12" fill="#a6b4c9">Contributions</text></g><g transform="translate(244 68)"><rect width="208" height="59" rx="11" fill="#121e38"/>
+      <text x="17" y="30" font-family='Segoe UI,Arial,sans-serif' font-size="23" font-weight="800" fill="#edf4ff">4</text>
+      <text x="17" y="49" font-family='Segoe UI,Arial,sans-serif' font-size="12" fill="#a6b4c9">Public repos</text></g><g transform="translate(24 138)"><rect width="208" height="59" rx="11" fill="#121e38"/>
+      <text x="17" y="30" font-family='Segoe UI,Arial,sans-serif' font-size="23" font-weight="800" fill="#edf4ff">0</text>
+      <text x="17" y="49" font-family='Segoe UI,Arial,sans-serif' font-size="12" fill="#a6b4c9">Stars earned</text></g><g transform="translate(244 138)"><rect width="208" height="59" rx="11" fill="#121e38"/>
+      <text x="17" y="30" font-family='Segoe UI,Arial,sans-serif' font-size="23" font-weight="800" fill="#edf4ff">0</text>
+      <text x="17" y="49" font-family='Segoe UI,Arial,sans-serif' font-size="12" fill="#a6b4c9">Pull requests</text></g>
+  </svg>

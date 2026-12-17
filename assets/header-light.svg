@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Mahmoud Maher Alserhi — Flutter developer and UI/UX designer">
+  <defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f1f7ff"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#067daf"/><stop offset="1" stop-color="#4d62c8"/></linearGradient></defs>
+  <rect x="1" y="1" width="998" height="298" rx="18" fill="url(#background)" stroke="#d6e3f1"/>
+  
+    <circle cx="878" cy="8" r="160" fill="#067daf" opacity=".09"/>
+    <circle cx="945" cy="284" r="135" fill="#4d62c8" opacity=".09"/>
+    <text x="54" y="74" font-family='Segoe UI,Arial,sans-serif' font-size="16" font-weight="700" letter-spacing="3" fill="#56687e">HELLO, WORLD — I'M</text>
+    <text x="52" y="133" font-family='Segoe UI,Arial,sans-serif' font-size="46" font-weight="800" fill="#1d2b3a">Mahmoud Maher <tspan fill="url(#accent)">Alserhi</tspan></text>
+    <text x="54" y="176" font-family='Segoe UI,Arial,sans-serif' font-size="20" fill="#56687e">Flutter developer &amp; UI/UX designer</text>
+    <g transform="translate(54 210)">
+      <rect width="162" height="32" rx="16" fill="#e5f3fc"/><text x="81" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#125a80">Gaza, Palestine</text>
+      <rect x="174" width="126" height="32" rx="16" fill="#e5f3fc"/><text x="237" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#125a80">Flutter + Dart</text>
+      <rect x="312" width="127" height="32" rx="16" fill="#e5f3fc"/><text x="375" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#125a80">UI/UX design</text>
+    </g>
+    <g transform="translate(708 63)">
+      <rect width="250" height="180" rx="13" fill="#f5f9ff" stroke="#d6e3f1"/>
+      <circle cx="18" cy="18" r="5" fill="#ff5f57"/><circle cx="35" cy="18" r="5" fill="#febc2e"/><circle cx="52" cy="18" r="5" fill="#28c840"/>
+      <text x="231" y="22" font-family='Cascadia Code,Consolas,monospace' text-anchor="end" font-size="11" fill="#56687e">main.dart</text>
+      <text x="19" y="64" font-family='Cascadia Code,Consolas,monospace' font-size="13" fill="#4d62c8">final developer = {</text>
+      <text x="19" y="89" font-family='Cascadia Code,Consolas,monospace' font-size="13" fill="#56687e">  name: <tspan fill="#067daf">'Mahmoud'</tspan>,</text>
+      <text x="19" y="114" font-family='Cascadia Code,Consolas,monospace' font-size="13" fill="#56687e">  focus: <tspan fill="#067daf">'Flutter'</tspan>,</text>
+      <text x="19" y="139" font-family='Cascadia Code,Consolas,monospace' font-size="13" fill="#56687e">  design: <tspan fill="#4d62c8">true</tspan>,</text>
+      <text x="19" y="164" font-family='Cascadia Code,Consolas,monospace' font-size="13" fill="#4d62c8">};</text>
+    </g>
+  </svg>
