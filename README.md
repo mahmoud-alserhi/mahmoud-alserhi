@@ -1,86 +1,81 @@
-<!-- Banner -->
+<a href="https://www.behance.net/MahmoudAlserhi">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img alt="Mahmoud Maher Alserhi, Flutter developer and UI/UX designer" src="assets/header-light.svg" width="100%">
+  </picture>
+</a>
+
 <p align="center">
-  <img src="https://github.com/mahmoud-alserhi/mahmoud-alserhi/blob/main/ChatGPT%20Image%20Jun%2026%2C%202025%2C%2002_46_40%20PM.png" alt="Mahmoud Maher Alserhi Banner" />
+  <a href="https://www.behance.net/MahmoudAlserhi"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=behance&logoColor=16B8EC" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/mahmoudalserhi/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=16B8EC" alt="LinkedIn"></a>
+  <a href="https://github.com/mahmoud-alserhi"><img src="https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=16B8EC" alt="GitHub"></a>
+  <img src="https://komarev.com/ghpvc/?username=mahmoud-alserhi&label=Profile%20views&color=067DAF&style=for-the-badge" alt="Profile views">
 </p>
 
-# 👋 Hey there! I'm Mahmoud Maher Alserhi
+## About me
 
-I'm a Flutter Developer from Gaza, Palestine 🇵🇸 with over 4 years of experience building fast, scalable, and user-friendly mobile applications. I love turning ideas into reality through clean code, thoughtful UI, and AI-powered experiences.
+I'm a Flutter developer and UI/UX designer from Gaza, Palestine. I build mobile applications with Flutter and Dart, with a focus on usable interfaces, clean code, and reliable integrations.
 
----
+```dart
+class Mahmoud extends Developer {
+  final role     = 'Flutter Developer & UI/UX Designer';
+  final location = 'Gaza, Palestine';
+  final focus    = ['Flutter', 'Dart', 'Mobile UI'];
+  final backend  = ['Firebase', 'REST APIs'];
+}
+```
 
-### 💼 What I Do
+## Tech stack
 
-I specialize in cross-platform mobile development using **Flutter & Firebase**. My work spans full-stack mobile solutions, UI/UX design, backend integration, clean architecture, and AI integrations.
-
-**What I'm good at:**
-- 📱 Flutter & Dart
-- ☁️ Firebase (Auth, Firestore, Storage, Messaging)
-- 🤖 AI Integration (LLM APIs, intelligent features, chat experiences)
-- 🔗 RESTful APIs
-- 🧠 State Management (Provider, Riverpod, GetX)
-- 📦 Modular Architecture
-- 🧪 Testing & CI/CD
-
----
-
-### 🛠 Tech Stack
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40" alt="Firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="40" height="40" alt="Dart" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40" alt="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40" alt="Git" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark&perline=3" alt="Flutter, Dart, and Firebase">
+  </a>
+  <br>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github&theme=dark&perline=2" alt="Git and GitHub">
+  </a>
 </p>
 
----
+## Featured projects
 
-### 🚀 Featured Projects
+<p align="center">
+  <a href="https://github.com/mahmoud-alserhi/islamy_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/islamy_project-dark.svg"><img alt="Islamy" src="assets/projects/islamy_project-light.svg" width="98%"></picture></a>
+</p>
 
-#### 🕌 [Islamy](https://github.com/mahmoud-alserhi/islamy_project)
-A Flutter Islamic application project written in Dart.
+<p align="center">
+  <a href="https://github.com/mahmoud-alserhi/weather"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/weather-dark.svg"><img alt="Weather" src="assets/projects/weather-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/mahmoud-alserhi/elancer_momma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/elancer_momma-dark.svg"><img alt="elancer_momma" src="assets/projects/elancer_momma-light.svg" width="49%"></picture></a>
+</p>
 
-#### 🌤️ [Weather](https://github.com/mahmoud-alserhi/weather)
-A Flutter application for viewing weather information.
+## GitHub activity
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img alt="GitHub stats" src="assets/stats-light.svg" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+    <img alt="Most used languages" src="assets/languages-light.svg" width="49%">
+  </picture>
+</p>
 
-### 📊 GitHub Stats
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mahmoud-alserhi&hide_border=true&border_radius=16&background=0B1020&stroke=263653&ring=16B8EC&fire=16B8EC&currStreakNum=EDF4FF&sideNums=EDF4FF&currStreakLabel=16B8EC&sideLabels=A6B4C9&dates=A6B4C9">
+    <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mahmoud-alserhi&hide_border=true&border_radius=16&background=F1F7FF&stroke=D6E3F1&ring=067DAF&fire=16B8EC&currStreakNum=1D2B3A&sideNums=1D2B3A&currStreakLabel=067DAF&sideLabels=56687E&dates=56687E" width="98%">
+  </picture>
+</p>
 
-![Mahmoud's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahmoud-alserhi&show_icons=true&theme=default)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoud-alserhi/mahmoud-alserhi/output/snake-dark.svg">
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/mahmoud-alserhi/mahmoud-alserhi/output/snake-light.svg" width="100%">
+  </picture>
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoud-alserhi&layout=compact)
+<p align="center">
+  <sub>Cards refresh daily from public GitHub activity · Let's build something meaningful together.</sub>
+</p>
 
----
-
-### 📈 Contribution Graph
-
-[![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=mahmoud-alserhi&bg_color=ffffff&color=007acc&line=00d4ff&point=007acc&area=true&hide_border=true)](https://github.com/mahmoud-alserhi)
-
----
-
-### 🎯 Badges & Tools
-
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-
----
-
-### 🤝 Let's Connect
-
-- 📧 Email: [mahmoudalserhi@gmail.com](mailto:mahmoudalserhi@gmail.com)
-- 🌍 Address: Gaza, Palestine
-- 💬 WhatsApp: [+972592659279](https://wa.me/972592659279)
-- 🔗 LinkedIn: [linkedin.com/in/mahmoudalserhi](https://www.linkedin.com/in/mahmoudalserhi/)
-- 🌐 Portfolio: [github.com/mahmoud-alserhi](https://github.com/mahmoud-alserhi)
-
----
-
-> _“I put love into Action”_
-
-Thanks for visiting! 👋
-
-Let's build something great together!
