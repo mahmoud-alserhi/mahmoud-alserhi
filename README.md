@@ -1,27 +1,26 @@
 <a href="https://www.behance.net/MahmoudAlserhi">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img alt="Mahmoud Maher Alserhi, Flutter developer and UI/UX designer" src="assets/header-light.svg" width="100%">
+    <img alt="Mahmoud Maher Al-Serhi, Flutter developer and UI/UX designer" src="assets/header-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
   <a href="https://www.behance.net/MahmoudAlserhi"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=behance&logoColor=16B8EC" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/mahmoudalserhi/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=16B8EC" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/mahmoudmalserhi/"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=16B8EC" alt="LinkedIn"></a>
   <a href="https://github.com/mahmoud-alserhi"><img src="https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=16B8EC" alt="GitHub"></a>
   <img src="https://komarev.com/ghpvc/?username=mahmoud-alserhi&label=Profile%20views&color=067DAF&style=for-the-badge" alt="Profile views">
 </p>
 
 ## About me
 
-I'm a Flutter developer and UI/UX designer from Gaza, Palestine. I build mobile applications with Flutter and Dart, with a focus on usable interfaces, clean code, and reliable integrations.
+I'm a Flutter developer and UI/UX designer focused on iOS and Android apps. My work includes mobile interfaces, API integrations, app architecture, and AI features.
 
 ```dart
 class Mahmoud extends Developer {
   final role     = 'Flutter Developer & UI/UX Designer';
-  final location = 'Gaza, Palestine';
-  final focus    = ['Flutter', 'Dart', 'Mobile UI'];
-  final backend  = ['Firebase', 'REST APIs'];
+  final platforms = ['iOS', 'Android'];
+  final skills    = ['Flutter', 'Dart', 'UI/UX', 'API integrations'];
 }
 ```
 
