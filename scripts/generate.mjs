@@ -96,14 +96,14 @@ function base(width, height, theme, title, body) {
 
 function header(theme) {
   const p = palettes[theme];
-  return base(1000, 300, theme, 'Mahmoud Maher Alserhi — Flutter developer and UI/UX designer', `
+  return base(1000, 300, theme, 'Mahmoud Maher Al-Serhi — Flutter developer and UI/UX designer', `
     <circle cx="878" cy="8" r="160" fill="${p.accent}" opacity=".09"/>
     <circle cx="945" cy="284" r="135" fill="${p.accent2}" opacity=".09"/>
     <text x="54" y="74" ${fonts} font-size="16" font-weight="700" letter-spacing="3" fill="${p.muted}">HELLO, WORLD — I'M</text>
-    <text x="52" y="133" ${fonts} font-size="46" font-weight="800" fill="${p.ink}">Mahmoud Maher <tspan fill="url(#accent)">Alserhi</tspan></text>
+    <text x="52" y="133" ${fonts} font-size="46" font-weight="800" fill="${p.ink}">Mahmoud Maher <tspan fill="url(#accent)">Al-Serhi</tspan></text>
     <text x="54" y="176" ${fonts} font-size="20" fill="${p.muted}">Flutter developer &amp; UI/UX designer</text>
     <g transform="translate(54 210)">
-      <rect width="162" height="32" rx="16" fill="${p.chip}"/><text x="81" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Gaza, Palestine</text>
+      <rect width="162" height="32" rx="16" fill="${p.chip}"/><text x="81" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">iOS &amp; Android</text>
       <rect x="174" width="126" height="32" rx="16" fill="${p.chip}"/><text x="237" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Flutter + Dart</text>
       <rect x="312" width="127" height="32" rx="16" fill="${p.chip}"/><text x="375" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">UI/UX design</text>
     </g>
