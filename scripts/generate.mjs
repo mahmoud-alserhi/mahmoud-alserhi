@@ -4,7 +4,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const login = 'mahmoud-alserhi';
 const output = new URL('../assets/', import.meta.url);
 const token = process.env.GITHUB_TOKEN;
-if (!token) throw new Error('GITHUB_TOKEN is required');
+if (!token && process.env.HEADER_ONLY !== '1') throw new Error('GITHUB_TOKEN is required');
 
 const projects = [
   { repo: 'islamy_project', title: 'Islamy', description: 'A Flutter Islamic application project written in Dart.', tags: ['Flutter', 'Dart'], wide: true },
@@ -96,18 +96,37 @@ function base(width, height, theme, title, body) {
 
 function header(theme) {
   const p = palettes[theme];
-  return base(1000, 300, theme, 'Mahmoud Maher Al-Serhi — Flutter developer and UI/UX designer', `
-    <circle cx="878" cy="8" r="160" fill="${p.accent}" opacity=".09"/>
-    <circle cx="945" cy="284" r="135" fill="${p.accent2}" opacity=".09"/>
-    <text x="54" y="74" ${fonts} font-size="16" font-weight="700" letter-spacing="3" fill="${p.muted}">HELLO, WORLD — I'M</text>
-    <text x="52" y="133" ${fonts} font-size="46" font-weight="800" fill="${p.ink}">Mahmoud Maher <tspan fill="url(#accent)">Al-Serhi</tspan></text>
-    <text x="54" y="176" ${fonts} font-size="20" fill="${p.muted}">Flutter developer &amp; UI/UX designer</text>
-    <g transform="translate(54 210)">
-      <rect width="162" height="32" rx="16" fill="${p.chip}"/><text x="81" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">iOS &amp; Android</text>
-      <rect x="174" width="126" height="32" rx="16" fill="${p.chip}"/><text x="237" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Flutter + Dart</text>
-      <rect x="312" width="127" height="32" rx="16" fill="${p.chip}"/><text x="375" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">UI/UX design</text>
+  return base(1000, 300, theme, 'Mahmoud Maher Al-Serhi — Senior Mobile App Developer at Malafi', `
+    <style>
+      .enter { animation: appear .75s ease-out both; }
+      .delay-1 { animation-delay: .15s; }
+      .delay-2 { animation-delay: .3s; }
+      .delay-3 { animation-delay: .45s; }
+      @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+      .drift { animation: drift 14s ease-in-out infinite alternate; transform-origin: center; }
+      .drift-alt { animation-duration: 18s; animation-direction: alternate-reverse; }
+      @keyframes drift { to { transform: translate(-34px, 18px) scale(1.12); } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .enter, .drift, .cursor { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+    <circle class="drift" cx="878" cy="8" r="160" fill="${p.accent}" opacity=".09"/>
+    <circle class="drift drift-alt" cx="945" cy="284" r="135" fill="${p.accent2}" opacity=".09"/>
+    <g class="enter">
+      <text x="54" y="69" ${fonts} font-size="14" font-weight="700" letter-spacing="2.3" fill="${p.muted}">SENIOR MOBILE APP DEVELOPER</text>
+      <text x="52" y="130" ${fonts} font-size="46" font-weight="800" fill="${p.ink}">Mahmoud Maher <tspan fill="url(#accent)">Al-Serhi</tspan></text>
     </g>
-    <g transform="translate(708 63)">
+    <g class="enter delay-1">
+      <text x="54" y="174" ${fonts} font-size="18" fill="${p.muted}">Crafting pixel-perfect mobile apps for iOS &amp; Android.</text>
+    </g>
+    <g class="enter delay-2" transform="translate(54 210)">
+      <rect width="120" height="32" rx="16" fill="${p.chip}"/><text x="60" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Malafi</text>
+      <rect x="132" width="126" height="32" rx="16" fill="${p.chip}"/><text x="195" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Flutter + Dart</text>
+      <rect x="270" width="136" height="32" rx="16" fill="${p.chip}"/><text x="338" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">UI/UX design</text>
+    </g>
+    <g class="enter delay-3" transform="translate(708 63)">
       <rect width="250" height="180" rx="13" fill="${p.panel}" stroke="${p.border}"/>
       <circle cx="18" cy="18" r="5" fill="#ff5f57"/><circle cx="35" cy="18" r="5" fill="#febc2e"/><circle cx="52" cy="18" r="5" fill="#28c840"/>
       <text x="231" y="22" ${mono} text-anchor="end" font-size="11" fill="${p.muted}">main.dart</text>
@@ -116,6 +135,7 @@ function header(theme) {
       <text x="19" y="114" ${mono} font-size="13" fill="${p.muted}">  focus: <tspan fill="${p.accent}">'Flutter'</tspan>,</text>
       <text x="19" y="139" ${mono} font-size="13" fill="${p.muted}">  design: <tspan fill="${p.accent2}">true</tspan>,</text>
       <text x="19" y="164" ${mono} font-size="13" fill="${p.accent2}">};</text>
+      <rect class="cursor" x="38" y="150" width="7" height="14" fill="${p.accent}"/>
     </g>`);
 }
 
@@ -173,14 +193,18 @@ function project(theme, item) {
     ${tagShapes}`);
 }
 
-const data = await profileData();
 await mkdir(new URL('projects/', output), { recursive: true });
 for (const theme of Object.keys(palettes)) {
   await writeFile(new URL(`header-${theme}.svg`, output), header(theme));
-  await writeFile(new URL(`stats-${theme}.svg`, output), stats(theme, data));
-  await writeFile(new URL(`languages-${theme}.svg`, output), languages(theme, data));
-  for (const item of projects) {
-    await writeFile(new URL(`projects/${item.repo}-${theme}.svg`, output), project(theme, item));
+}
+if (process.env.HEADER_ONLY !== '1') {
+  const data = await profileData();
+  for (const theme of Object.keys(palettes)) {
+    await writeFile(new URL(`stats-${theme}.svg`, output), stats(theme, data));
+    await writeFile(new URL(`languages-${theme}.svg`, output), languages(theme, data));
+    for (const item of projects) {
+      await writeFile(new URL(`projects/${item.repo}-${theme}.svg`, output), project(theme, item));
+    }
   }
 }
 console.log(`Updated public profile cards for ${login}`);
