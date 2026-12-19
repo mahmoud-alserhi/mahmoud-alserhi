@@ -103,7 +103,7 @@ function header(theme) {
       .delay-2 { animation-delay: .3s; }
       .delay-3 { animation-delay: .45s; }
       @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
-      .drift { animation: drift 14s ease-in-out infinite alternate; transform-origin: center; }
+      .drift { animation: drift 14s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
       .drift-alt { animation-duration: 18s; animation-direction: alternate-reverse; }
       @keyframes drift { to { transform: translate(-34px, 18px) scale(1.12); } }
       .cursor { animation: blink 1s steps(1) infinite; }
@@ -112,19 +112,20 @@ function header(theme) {
         .enter, .drift, .cursor { animation: none !important; opacity: 1 !important; }
       }
     </style>
-    <circle class="drift" cx="878" cy="8" r="160" fill="${p.accent}" opacity=".09"/>
-    <circle class="drift drift-alt" cx="945" cy="284" r="135" fill="${p.accent2}" opacity=".09"/>
+    <circle class="drift" cx="878" cy="8" r="160" fill="${p.accent}" opacity=".14"/>
+    <circle class="drift drift-alt" cx="945" cy="284" r="135" fill="${p.accent2}" opacity=".13"/>
+    <circle class="drift" cx="26" cy="320" r="120" fill="${p.accent}" opacity=".08"/>
     <g class="enter">
-      <text x="54" y="69" ${fonts} font-size="14" font-weight="700" letter-spacing="2.3" fill="${p.muted}">SENIOR MOBILE APP DEVELOPER</text>
+      <text x="54" y="69" ${fonts} font-size="14" font-weight="700" letter-spacing="2.3" fill="${p.muted}">HELLO, WORLD — I'M</text>
       <text x="52" y="130" ${fonts} font-size="46" font-weight="800" fill="${p.ink}">Mahmoud Maher <tspan fill="url(#accent)">Al-Serhi</tspan></text>
     </g>
     <g class="enter delay-1">
-      <text x="54" y="174" ${fonts} font-size="18" fill="${p.muted}">Crafting pixel-perfect mobile apps for iOS &amp; Android.</text>
+      <text x="54" y="174" ${fonts} font-size="18" fill="${p.muted}">Senior Flutter developer crafting fast, pixel-perfect mobile apps.</text>
     </g>
     <g class="enter delay-2" transform="translate(54 210)">
-      <rect width="120" height="32" rx="16" fill="${p.chip}"/><text x="60" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Malafi</text>
-      <rect x="132" width="126" height="32" rx="16" fill="${p.chip}"/><text x="195" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Flutter + Dart</text>
-      <rect x="270" width="136" height="32" rx="16" fill="${p.chip}"/><text x="338" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">UI/UX design</text>
+      <rect width="150" height="32" rx="16" fill="${p.chip}"/><text x="75" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Gaza, Palestine</text>
+      <rect x="162" width="120" height="32" rx="16" fill="${p.chip}"/><text x="222" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">Malafi</text>
+      <rect x="294" width="150" height="32" rx="16" fill="${p.chip}"/><text x="369" y="21" ${fonts} text-anchor="middle" font-size="13" font-weight="600" fill="${p.chipInk}">iOS &amp; Android</text>
     </g>
     <g class="enter delay-3" transform="translate(708 63)">
       <rect width="250" height="180" rx="13" fill="${p.panel}" stroke="${p.border}"/>
