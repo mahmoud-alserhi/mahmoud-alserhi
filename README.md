@@ -1,7 +1,7 @@
 <a href="https://www.behance.net/MahmoudAlserhi">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2">
-    <img alt="Mahmoud Maher Al-Serhi, Flutter developer and UI/UX designer" src="assets/header-light.svg?v=2" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3">
+    <img alt="Mahmoud Maher Al-Serhi, Senior Mobile App Developer" src="assets/header-light.svg?v=3" width="100%">
   </picture>
 </a>
 
@@ -14,13 +14,18 @@
 
 ## About me
 
-I'm a Flutter developer and UI/UX designer focused on iOS and Android apps. My work includes mobile interfaces, API integrations, app architecture, and AI features.
+I'm a Senior Mobile App Developer from Gaza, currently at **Malafi**. My experience spans Flutter development for iOS and Android, UI/UX design, app architecture, API integrations, and AI features. I focus on pixel-perfect interfaces and smooth mobile experiences. I'm open to freelance projects and meaningful collaborations.
 
 ```dart
 class Mahmoud extends Developer {
-  final role     = 'Flutter Developer & UI/UX Designer';
+  final role      = 'Senior Mobile App Developer';
+  final company   = 'Malafi';
+  final location  = 'Gaza, Palestine';
+  final focus     = ['Pixel-perfect UI', 'App architecture', 'UI/UX design'];
   final platforms = ['iOS', 'Android'];
-  final skills    = ['Flutter', 'Dart', 'UI/UX', 'API integrations'];
+  final skills    = ['Flutter', 'Dart', 'AI features'];
+  final backend   = ['Firebase', 'REST APIs'];
+  final openTo    = 'Freelance projects and meaningful collaborations';
 }
 ```
 
