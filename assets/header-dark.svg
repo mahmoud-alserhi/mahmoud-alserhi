@@ -9,7 +9,7 @@
       .delay-2 { animation-delay: .3s; }
       .delay-3 { animation-delay: .45s; }
       @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
-      .drift { animation: drift 14s ease-in-out infinite alternate; transform-origin: center; }
+      .drift { animation: drift 14s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
       .drift-alt { animation-duration: 18s; animation-direction: alternate-reverse; }
       @keyframes drift { to { transform: translate(-34px, 18px) scale(1.12); } }
       .cursor { animation: blink 1s steps(1) infinite; }
@@ -18,19 +18,20 @@
         .enter, .drift, .cursor { animation: none !important; opacity: 1 !important; }
       }
     </style>
-    <circle class="drift" cx="878" cy="8" r="160" fill="#16b8ec" opacity=".09"/>
-    <circle class="drift drift-alt" cx="945" cy="284" r="135" fill="#687dff" opacity=".09"/>
+    <circle class="drift" cx="878" cy="8" r="160" fill="#16b8ec" opacity=".14"/>
+    <circle class="drift drift-alt" cx="945" cy="284" r="135" fill="#687dff" opacity=".13"/>
+    <circle class="drift" cx="26" cy="320" r="120" fill="#16b8ec" opacity=".08"/>
     <g class="enter">
-      <text x="54" y="69" font-family='Segoe UI,Arial,sans-serif' font-size="14" font-weight="700" letter-spacing="2.3" fill="#a6b4c9">SENIOR MOBILE APP DEVELOPER</text>
+      <text x="54" y="69" font-family='Segoe UI,Arial,sans-serif' font-size="14" font-weight="700" letter-spacing="2.3" fill="#a6b4c9">HELLO, WORLD — I'M</text>
       <text x="52" y="130" font-family='Segoe UI,Arial,sans-serif' font-size="46" font-weight="800" fill="#edf4ff">Mahmoud Maher <tspan fill="url(#accent)">Al-Serhi</tspan></text>
     </g>
     <g class="enter delay-1">
-      <text x="54" y="174" font-family='Segoe UI,Arial,sans-serif' font-size="18" fill="#a6b4c9">Crafting pixel-perfect mobile apps for iOS &amp; Android.</text>
+      <text x="54" y="174" font-family='Segoe UI,Arial,sans-serif' font-size="18" fill="#a6b4c9">Senior Flutter developer crafting fast, pixel-perfect mobile apps.</text>
     </g>
     <g class="enter delay-2" transform="translate(54 210)">
-      <rect width="120" height="32" rx="16" fill="#1d3354"/><text x="60" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#b6e7ff">Malafi</text>
-      <rect x="132" width="126" height="32" rx="16" fill="#1d3354"/><text x="195" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#b6e7ff">Flutter + Dart</text>
-      <rect x="270" width="136" height="32" rx="16" fill="#1d3354"/><text x="338" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#b6e7ff">UI/UX design</text>
+      <rect width="150" height="32" rx="16" fill="#1d3354"/><text x="75" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#b6e7ff">Gaza, Palestine</text>
+      <rect x="162" width="120" height="32" rx="16" fill="#1d3354"/><text x="222" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#b6e7ff">Malafi</text>
+      <rect x="294" width="150" height="32" rx="16" fill="#1d3354"/><text x="369" y="21" font-family='Segoe UI,Arial,sans-serif' text-anchor="middle" font-size="13" font-weight="600" fill="#b6e7ff">iOS &amp; Android</text>
     </g>
     <g class="enter delay-3" transform="translate(708 63)">
       <rect width="250" height="180" rx="13" fill="#121e38" stroke="#263653"/>
