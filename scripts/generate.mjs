@@ -39,11 +39,10 @@ async function profileData() {
     user(login:$login){
       createdAt
       followers { totalCount }
-      pullRequests { totalCount }
       contributionsCollection { contributionYears }
       repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){
         totalCount
-        nodes { name stargazerCount languages(first:8,orderBy:{field:SIZE,direction:DESC}){
+        nodes { name languages(first:8,orderBy:{field:SIZE,direction:DESC}){
           edges { size node { name color } }
         } }
       }
@@ -61,7 +60,9 @@ async function profileData() {
     contributions += yearly.user.contributionsCollection.contributionCalendar.totalContributions;
   }
   const repos = user.repositories.nodes;
-  const ignored = new Set(['C++', 'CMake', 'C', 'Swift', 'Objective-C', 'Kotlin', 'Ruby', 'Shell', 'Batchfile', 'PowerShell', 'Makefile']);
+  // This profile focuses on mobile work. Keep the chart aligned with the
+  // technologies shown above, while leaving out incidental web files.
+  const ignored = new Set(['JavaScript', 'TypeScript', 'HTML', 'CSS', 'SCSS', 'Sass', 'Less', 'Vue', 'Svelte', 'Astro', 'MDX', 'C++', 'CMake', 'C', 'Ruby', 'Shell', 'Batchfile', 'PowerShell', 'Makefile']);
   const languageMap = new Map();
   for (const repo of repos) {
     for (const edge of repo.languages.edges) {
@@ -77,8 +78,8 @@ async function profileData() {
   return {
     contributions,
     repos: user.repositories.totalCount,
-    stars: repos.reduce((total, repo) => total + repo.stargazerCount, 0),
-    prs: user.pullRequests.totalCount,
+    dartRepos: repos.filter(repo => repo.languages.edges.some(edge => edge.node.name === 'Dart')).length,
+    followers: user.followers.totalCount,
     since: new Date(user.createdAt).getUTCFullYear(),
     languages,
   };
@@ -145,8 +146,8 @@ function stats(theme, d) {
   const items = [
     ['Contributions', compact(d.contributions)],
     ['Public repos', compact(d.repos)],
-    ['Stars earned', compact(d.stars)],
-    ['Pull requests', compact(d.prs)],
+    ['Dart repos', compact(d.dartRepos)],
+    ['Followers', compact(d.followers)],
   ];
   const cards = items.map(([label, value], index) => {
     const x = 24 + index % 2 * 220, y = 68 + Math.floor(index / 2) * 70;
@@ -174,8 +175,8 @@ function languages(theme, d) {
       <text x="21" ${fonts} font-size="13" font-weight="600" fill="${p.ink}">${xml(item.name)}</text>
       <text x="205" ${fonts} font-size="12" text-anchor="end" fill="${p.muted}">${item.percentage.toFixed(1)}%</text></g>`;
   }).join('');
-  return base(480, 230, theme, 'Most used languages in public original repositories', `
-    <text x="24" y="42" ${fonts} font-size="18" font-weight="700" fill="${p.ink}">Most used languages</text>
+  return base(480, 230, theme, 'Mobile code languages in public original repositories', `
+    <text x="24" y="42" ${fonts} font-size="18" font-weight="700" fill="${p.ink}">Mobile code languages</text>
     <text x="456" y="42" ${fonts} font-size="11" text-anchor="end" fill="${p.muted}">public original repos</text>
     <g transform="translate(24 69)"><rect width="432" height="10" rx="5" fill="${p.panel}"/>${bars}</g>${legend}`);
 }
