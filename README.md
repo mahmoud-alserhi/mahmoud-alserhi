@@ -1,7 +1,7 @@
 <a href="https://www.behance.net/MahmoudAlserhi">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=3">
-    <img alt="Mahmoud Maher Al-Serhi, Senior Mobile App Developer" src="assets/header-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4">
+    <img alt="Mahmoud Maher Al-Serhi, Senior Mobile App Developer" src="assets/header-light.svg?v=4" width="100%">
   </picture>
 </a>
 
@@ -33,11 +33,11 @@ class Mahmoud extends Developer {
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark&perline=3" alt="Flutter, Dart, and Firebase">
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,kotlin,swift&theme=dark&perline=6" alt="Mobile: Flutter, Dart, Firebase, Android Studio, Kotlin, and Swift">
   </a>
   <br>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github&theme=dark&perline=2" alt="Git and GitHub">
+    <img src="https://skillicons.dev/icons?i=java,mysql,postman,figma,git,github,linux&theme=dark&perline=7" alt="Tools: Java, MySQL, Postman, Figma, Git, GitHub, and Linux">
   </a>
 </p>
 
