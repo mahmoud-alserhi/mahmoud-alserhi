@@ -1,15 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" role="img" aria-label="Most used languages in public original repositories">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230" role="img" aria-label="Mobile code languages in public original repositories">
   <defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#f1f7ff"/></linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#067daf"/><stop offset="1" stop-color="#4d62c8"/></linearGradient></defs>
   <rect x="1" y="1" width="478" height="228" rx="18" fill="url(#background)" stroke="#d6e3f1"/>
   
-    <text x="24" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="18" font-weight="700" fill="#1d2b3a">Most used languages</text>
+    <text x="24" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="18" font-weight="700" fill="#1d2b3a">Mobile code languages</text>
     <text x="456" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="11" text-anchor="end" fill="#56687e">public original repos</text>
-    <g transform="translate(24 69)"><rect width="432" height="10" rx="5" fill="#f5f9ff"/><rect x="0.0" width="415.1" height="10" fill="#00B4AB"/><rect x="415.1" width="13.4" height="10" fill="#f1e05a"/><rect x="428.5" width="3.5" height="10" fill="#e34c26"/></g><g transform="translate(24 116)"><circle cy="-4" cx="6" r="6" fill="#00B4AB"/>
+    <g transform="translate(24 69)"><rect width="432" height="10" rx="5" fill="#f5f9ff"/><rect x="0.0" width="428.0" height="10" fill="#00B4AB"/><rect x="428.0" width="3.4" height="10" fill="#F05138"/><rect x="431.4" width="0.4" height="10" fill="#A97BFF"/><rect x="431.9" width="0.1" height="10" fill="#438eff"/></g><g transform="translate(24 116)"><circle cy="-4" cx="6" r="6" fill="#00B4AB"/>
       <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#1d2b3a">Dart</text>
-      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">96.1%</text></g><g transform="translate(244 116)"><circle cy="-4" cx="6" r="6" fill="#f1e05a"/>
-      <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#1d2b3a">JavaScript</text>
-      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">3.1%</text></g><g transform="translate(24 148)"><circle cy="-4" cx="6" r="6" fill="#e34c26"/>
-      <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#1d2b3a">HTML</text>
-      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">0.8%</text></g>
+      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">99.1%</text></g><g transform="translate(244 116)"><circle cy="-4" cx="6" r="6" fill="#F05138"/>
+      <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#1d2b3a">Swift</text>
+      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">0.8%</text></g><g transform="translate(24 148)"><circle cy="-4" cx="6" r="6" fill="#A97BFF"/>
+      <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#1d2b3a">Kotlin</text>
+      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">0.1%</text></g><g transform="translate(244 148)"><circle cy="-4" cx="6" r="6" fill="#438eff"/>
+      <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#1d2b3a">Objective-C</text>
+      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#56687e">0.0%</text></g>
   </svg>
