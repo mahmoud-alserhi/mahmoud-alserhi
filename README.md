@@ -56,12 +56,12 @@ class Mahmoud extends Developer {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-    <img alt="GitHub stats" src="assets/stats-light.svg" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=5">
+    <img alt="GitHub stats" src="assets/stats-light.svg?v=5" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-    <img alt="Mobile code languages in public repositories" src="assets/languages-light.svg" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=5">
+    <img alt="Mobile code languages in public repositories" src="assets/languages-light.svg?v=5" width="49%">
   </picture>
 </p>
 
