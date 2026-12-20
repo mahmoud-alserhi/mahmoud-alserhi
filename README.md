@@ -61,14 +61,7 @@ class Mahmoud extends Developer {
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-    <img alt="Most used languages" src="assets/languages-light.svg" width="49%">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mahmoud-alserhi&hide_border=true&border_radius=16&background=0B1020&stroke=263653&ring=16B8EC&fire=16B8EC&currStreakNum=EDF4FF&sideNums=EDF4FF&currStreakLabel=16B8EC&sideLabels=A6B4C9&dates=A6B4C9">
-    <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mahmoud-alserhi&hide_border=true&border_radius=16&background=F1F7FF&stroke=D6E3F1&ring=067DAF&fire=16B8EC&currStreakNum=1D2B3A&sideNums=1D2B3A&currStreakLabel=067DAF&sideLabels=56687E&dates=56687E" width="98%">
+    <img alt="Mobile code languages in public repositories" src="assets/languages-light.svg" width="49%">
   </picture>
 </p>
 
@@ -79,7 +72,9 @@ class Mahmoud extends Developer {
   </picture>
 </p>
 
-<p align="center">
-  <sub>Cards refresh daily from public GitHub activity · Let's build something meaningful together.</sub>
-</p>
+<p align="center"><sub>Cards refresh daily from public GitHub activity.</sub></p>
+
+## Let's connect
+
+I'm open to freelance Flutter projects and meaningful UI/UX collaborations. See my [portfolio](https://www.behance.net/MahmoudAlserhi) or [connect with me on LinkedIn](https://www.linkedin.com/in/mahmoudmalserhi/).
 
