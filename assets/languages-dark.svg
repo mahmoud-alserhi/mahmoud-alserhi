@@ -5,11 +5,11 @@
   
     <text x="24" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="18" font-weight="700" fill="#edf4ff">Most used languages</text>
     <text x="456" y="42" font-family='Segoe UI,Arial,sans-serif' font-size="11" text-anchor="end" fill="#a6b4c9">public original repos</text>
-    <g transform="translate(24 69)"><rect width="432" height="10" rx="5" fill="#121e38"/><rect x="0.0" width="416.5" height="10" fill="#00B4AB"/><rect x="416.5" width="12.0" height="10" fill="#f1e05a"/><rect x="428.5" width="3.5" height="10" fill="#e34c26"/></g><g transform="translate(24 116)"><circle cy="-4" cx="6" r="6" fill="#00B4AB"/>
+    <g transform="translate(24 69)"><rect width="432" height="10" rx="5" fill="#121e38"/><rect x="0.0" width="415.1" height="10" fill="#00B4AB"/><rect x="415.1" width="13.4" height="10" fill="#f1e05a"/><rect x="428.5" width="3.5" height="10" fill="#e34c26"/></g><g transform="translate(24 116)"><circle cy="-4" cx="6" r="6" fill="#00B4AB"/>
       <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#edf4ff">Dart</text>
-      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#a6b4c9">96.4%</text></g><g transform="translate(244 116)"><circle cy="-4" cx="6" r="6" fill="#f1e05a"/>
+      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#a6b4c9">96.1%</text></g><g transform="translate(244 116)"><circle cy="-4" cx="6" r="6" fill="#f1e05a"/>
       <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#edf4ff">JavaScript</text>
-      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#a6b4c9">2.8%</text></g><g transform="translate(24 148)"><circle cy="-4" cx="6" r="6" fill="#e34c26"/>
+      <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#a6b4c9">3.1%</text></g><g transform="translate(24 148)"><circle cy="-4" cx="6" r="6" fill="#e34c26"/>
       <text x="21" font-family='Segoe UI,Arial,sans-serif' font-size="13" font-weight="600" fill="#edf4ff">HTML</text>
       <text x="205" font-family='Segoe UI,Arial,sans-serif' font-size="12" text-anchor="end" fill="#a6b4c9">0.8%</text></g>
   </svg>
