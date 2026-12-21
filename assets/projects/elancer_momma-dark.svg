@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" role="img" aria-label="elancer_momma">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="170" viewBox="0 0 480 170" role="img" aria-label="Elancer Momma">
   <defs><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#111a33"/></linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#16b8ec"/><stop offset="1" stop-color="#687dff"/></linearGradient></defs>
   <rect x="1" y="1" width="478" height="168" rx="18" fill="url(#background)" stroke="#263653"/>
   
     <rect x="24" y="0" width="66" height="3" rx="2" fill="url(#accent)"/>
-    <text x="24" y="46" font-family='Segoe UI,Arial,sans-serif' font-size="20" font-weight="750" fill="#edf4ff">elancer_momma</text>
-    <text x="24" y="90" font-family='Segoe UI,Arial,sans-serif' font-size="14" fill="#a6b4c9">A Flutter project for a women's accessories store.</text>
+    <text x="24" y="46" font-family='Segoe UI,Arial,sans-serif' font-size="20" font-weight="750" fill="#edf4ff">Elancer Momma</text>
+    <text x="24" y="90" font-family='Segoe UI,Arial,sans-serif' font-size="14" fill="#a6b4c9">Accessories storefront with categories and favorites.</text>
     <g transform="translate(24 130)"><rect width="78" height="23" rx="11" fill="#1d3354"/>
       <text x="39" y="16" text-anchor="middle" font-family='Segoe UI,Arial,sans-serif' font-size="12" font-weight="600" fill="#b6e7ff">Flutter</text></g><g transform="translate(112 130)"><rect width="78" height="23" rx="11" fill="#1d3354"/>
       <text x="39" y="16" text-anchor="middle" font-family='Segoe UI,Arial,sans-serif' font-size="12" font-weight="600" fill="#b6e7ff">Dart</text></g>
+    <text x="456" y="146" font-family='Segoe UI,Arial,sans-serif' text-anchor="end" font-size="12" font-weight="600" fill="#16b8ec">SOURCE &amp; SETUP  →</text>
   </svg>

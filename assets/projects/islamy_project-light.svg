@@ -5,8 +5,9 @@
   
     <rect x="24" y="0" width="66" height="3" rx="2" fill="url(#accent)"/>
     <text x="24" y="46" font-family='Segoe UI,Arial,sans-serif' font-size="20" font-weight="750" fill="#1d2b3a">Islamy</text>
-    <text x="24" y="90" font-family='Segoe UI,Arial,sans-serif' font-size="14" fill="#56687e">A Flutter Islamic application project written in Dart.</text>
+    <text x="24" y="90" font-family='Segoe UI,Arial,sans-serif' font-size="14" fill="#56687e">Flutter app with authentication, localization, and GetX.</text>
     <g transform="translate(24 130)"><rect width="78" height="23" rx="11" fill="#e5f3fc"/>
       <text x="39" y="16" text-anchor="middle" font-family='Segoe UI,Arial,sans-serif' font-size="12" font-weight="600" fill="#125a80">Flutter</text></g><g transform="translate(112 130)"><rect width="78" height="23" rx="11" fill="#e5f3fc"/>
       <text x="39" y="16" text-anchor="middle" font-family='Segoe UI,Arial,sans-serif' font-size="12" font-weight="600" fill="#125a80">Dart</text></g>
+    <text x="956" y="146" font-family='Segoe UI,Arial,sans-serif' text-anchor="end" font-size="12" font-weight="600" fill="#067daf">SOURCE &amp; SETUP  →</text>
   </svg>
