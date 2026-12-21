@@ -7,9 +7,9 @@ const token = process.env.GITHUB_TOKEN;
 if (!token && process.env.HEADER_ONLY !== '1') throw new Error('GITHUB_TOKEN is required');
 
 const projects = [
-  { repo: 'islamy_project', title: 'Islamy', description: 'A Flutter Islamic application project written in Dart.', tags: ['Flutter', 'Dart'], wide: true },
-  { repo: 'weather', title: 'Weather', description: 'A Flutter application for viewing weather information.', tags: ['Flutter', 'Dart'] },
-  { repo: 'elancer_momma', title: 'elancer_momma', description: "A Flutter project for a women's accessories store.", tags: ['Flutter', 'Dart'] },
+  { repo: 'islamy_project', title: 'Islamy', description: 'Flutter app with authentication, localization, and GetX.', tags: ['Flutter', 'Dart'], wide: true },
+  { repo: 'weather', title: 'Weather', description: 'Weather app with a localized home screen.', tags: ['Flutter', 'Dart'] },
+  { repo: 'elancer_momma', title: 'Elancer Momma', description: 'Accessories storefront with categories and favorites.', tags: ['Flutter', 'Dart'] },
 ];
 
 const palettes = {
@@ -192,7 +192,8 @@ function project(theme, item) {
     <rect x="24" y="0" width="66" height="3" rx="2" fill="url(#accent)"/>
     <text x="24" y="46" ${fonts} font-size="20" font-weight="750" fill="${p.ink}">${xml(item.title)}</text>
     <text x="24" y="90" ${fonts} font-size="14" fill="${p.muted}">${xml(item.description)}</text>
-    ${tagShapes}`);
+    ${tagShapes}
+    <text x="${width-24}" y="146" ${fonts} text-anchor="end" font-size="12" font-weight="600" fill="${p.accent}">SOURCE &amp; SETUP  →</text>`);
 }
 
 await mkdir(new URL('projects/', output), { recursive: true });
