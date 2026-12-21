@@ -44,12 +44,12 @@ class Mahmoud extends Developer {
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/mahmoud-alserhi/islamy_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/islamy_project-dark.svg"><img alt="Islamy" src="assets/projects/islamy_project-light.svg" width="98%"></picture></a>
+  <a href="https://github.com/mahmoud-alserhi/islamy_project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/islamy_project-dark.svg?v=6"><img alt="Islamy" src="assets/projects/islamy_project-light.svg?v=6" width="98%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahmoud-alserhi/weather"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/weather-dark.svg"><img alt="Weather" src="assets/projects/weather-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/mahmoud-alserhi/elancer_momma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/elancer_momma-dark.svg"><img alt="elancer_momma" src="assets/projects/elancer_momma-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/mahmoud-alserhi/weather"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/weather-dark.svg?v=6"><img alt="Weather" src="assets/projects/weather-light.svg?v=6" width="49%"></picture></a>
+  <a href="https://github.com/mahmoud-alserhi/elancer_momma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/elancer_momma-dark.svg?v=6"><img alt="Elancer Momma" src="assets/projects/elancer_momma-light.svg?v=6" width="49%"></picture></a>
 </p>
 
 ## GitHub activity
