@@ -52,6 +52,12 @@ class Mahmoud extends Developer {
   <a href="https://github.com/mahmoud-alserhi/elancer_momma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/elancer_momma-dark.svg?v=6"><img alt="Elancer Momma" src="assets/projects/elancer_momma-light.svg?v=6" width="49%"></picture></a>
 </p>
 
+## UI/UX case studies
+
+- [KTEB App](https://www.behance.net/gallery/163211163/KTEB-APP)
+- [Abu Dhabi International Marine Sports Club](https://www.behance.net/gallery/115460139/Design-For-Abu-Dhabi-International-Marine-Sports-Club)
+- [Liwa Sport Club](https://www.behance.net/gallery/104894711/Liwa-Sport-Club)
+
 ## GitHub activity
 
 <p align="center">
