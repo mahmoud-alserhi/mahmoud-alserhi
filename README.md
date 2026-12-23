@@ -14,11 +14,11 @@
 
 ## About me
 
-I'm a Senior Mobile App Developer from Gaza, currently at **Malafi**. My experience spans Flutter development for iOS and Android, UI/UX design, app architecture, API integrations, and AI features. I focus on pixel-perfect interfaces and smooth mobile experiences. I'm open to freelance projects and meaningful collaborations.
+I'm a Mobile App Developer from Gaza, working with Flutter since 2021. I'm the Lead Mobile Developer at **Malafi**, a health records app live on Google Play. My work covers Flutter development for Android and iOS, UI/UX design, app architecture and API integration. I'm open to freelance projects.
 
 ```dart
 class Mahmoud extends Developer {
-  final role      = 'Senior Mobile App Developer';
+  final role      = 'Mobile App Developer';
   final company   = 'Malafi';
   final location  = 'Gaza, Palestine';
   final focus     = ['Pixel-perfect UI', 'App architecture', 'UI/UX design'];
@@ -54,9 +54,9 @@ class Mahmoud extends Developer {
 
 ## UI/UX case studies
 
-- [KTEB App](https://www.behance.net/gallery/163211163/KTEB-APP)
-- [Abu Dhabi International Marine Sports Club](https://www.behance.net/gallery/115460139/Design-For-Abu-Dhabi-International-Marine-Sports-Club)
-- [Liwa Sport Club](https://www.behance.net/gallery/104894711/Liwa-Sport-Club)
+- [KTEB: development and UI/UX](https://www.behance.net/gallery/260331895/KTEB-On-Duty-Pharmacy-App-UIUX-Flutter)
+- [Abu Dhabi Marine Sports Club: UI/UX design](https://www.behance.net/gallery/260332189/Abu-Dhabi-Marine-Sports-Club-App-UIUX-Design)
+- [Liwa Sport Club: UI/UX design](https://www.behance.net/gallery/260331729/Liwa-Sport-Club-Races-Events-App-UIUX-Design)
 
 ## GitHub activity
 
