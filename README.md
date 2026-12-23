@@ -1,7 +1,7 @@
 <a href="https://www.behance.net/MahmoudAlserhi">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-banner.png">
-    <img alt="Mahmoud Alserhi, Mobile App Developer and UX/UI Designer" src="assets/header-banner.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=4">
+    <img alt="Mahmoud Maher Al-Serhi, Senior Mobile App Developer" src="assets/header-light.svg?v=4" width="100%">
   </picture>
 </a>
 
